@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+backend/dist/
+*.tsbuildinfo
+
+# Vite
+.vite/
+
+# Database (local/dev data)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Optional: keep data folder but ignore DB files (uncomment if you prefer)
+# data/
